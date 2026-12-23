@@ -15,6 +15,7 @@ Every link below opens the running app. What each one does for the person using 
 | Project | Live | What it does |
 | --- | --- | --- |
 | **Sofra** — food delivery | [sofra-food.runasp.net](https://sofra-food.runasp.net) | A customer in Cairo picks a restaurant, orders and watches the courier move on a live map; restaurant owners get an order board, couriers get a delivery list. ASP.NET Core 10, Angular, SignalR, JWT, SQL Server. Code is private. |
+| **Market Pro POS** | [market-pro-pos.flyasp.net](https://market-pro-pos.flyasp.net) | Supermarket point of sale, running as a live demo on demo data: cashier screen with barcode search, cart, VAT, ZATCA Phase-1 e-invoice QR and a 58mm thermal receipt, stock deducting on every sale. .NET 10 + Angular 20 + SQL Server. |
 | **اخترنالك / Laptop Finder** | [laptop-finder-eg.pages.dev](https://laptop-finder-eg.pages.dev) | Egyptian buyers answer a few questions in Arabic and get laptop and phone picks from real store prices, with a daily price history. Collector pipeline + ranking + chat assistant. |
 | **TAIR طاير** | [tair-store.pages.dev](https://tair-store.pages.dev) | Sneaker and streetwear marketplace: browse, buy with cash on delivery, or list a pair to sell; virtual try-on in the browser. |
 | **ميعادي Meyadi** | [meyadi.pages.dev](https://meyadi.pages.dev) | Small shops take bookings from a public page with no app and no signup; the owner sees the day's queue, expected revenue and no-shows. [Demo salon](https://meyadi.pages.dev/s/demo-salon/). |
@@ -23,17 +24,16 @@ Every link below opens the running app. What each one does for the person using 
 | **صيدلية النور / Nour Pharmacy** | [shaker-emad1.github.io/nour-pharmacy](https://shaker-emad1.github.io/nour-pharmacy/) | A pharmacy till, stock and prescription flow that runs entirely in the browser, for trying the whole flow without a server. Demo data, saved in the browser only. |
 | **NOVENTRA** — company site | [noventra-eg.pages.dev](https://noventra-eg.pages.dev) | The company site: services and project brief form, Arabic first with an English toggle. React + Vite + Tailwind. Code is private. |
 | **Portfolio** | [shaker-portfolio-preview.pages.dev](https://shaker-portfolio-preview.pages.dev) | Work, stack and background, in Arabic. |
+| **Ostazi** | [ostazi-teacher.pages.dev](https://ostazi-teacher.pages.dev) | A physics teacher's course platform in Arabic: course pages, weekly live sessions, exams that mark themselves, certificate lookup and student login. Code is private. |
 | **A.S Brand Store** | [a-s-brand-store-2vit.vercel.app](https://a-s-brand-store-2vit.vercel.app) | Storefront and admin dashboard for a real business: catalogue, cart, checkout, order management. ASP.NET Core 10 + React + PostgreSQL. |
 
 ## Code only — no live deployment
 
 These run locally (`docker compose up` or `dotnet run`). None of them is hosted, so there is no link.
 
-- **market-pro-pos** — supermarket point of sale: RTL cashier screen, ZATCA Phase-1 e-invoice QR, thermal receipt, barcode lookup, stock movements. .NET 10 + Angular 20 + SQL Server, one `docker compose up`.
 - **CircuitBay** — e-commerce backend API: Clean Architecture, EF Core, SQL Server, Redis, Hangfire jobs, JWT. CI builds it and runs the test suite on every push.
 - **RecruitPro** — recruitment management: ASP.NET Core + Angular 20, Clean Architecture, JWT, Docker.
 - **دكانك Dukkanak** *(private)* — offline Windows cashier for Egyptian shops: barcode selling, invoices, stock, customer credit, purchases, shifts, 23 xUnit tests. WPF + SQLite.
-- **Ostazi** *(private)* — teacher course platform.
 
 ## Experiments
 
